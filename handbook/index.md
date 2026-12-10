@@ -30,7 +30,7 @@ For more on general Scripps information and policies (including campus maps, sec
 * [Lunch options](/handbook/lunch-options)
 * [How to work the lights](https://docs.google.com/presentation/d/1vSX05AUbuNsRd-o7zye5GS9lwIm53WDJZODOFoBt4H4/edit)
 * [Safety and Security](/handbook/safety-and-security)
-* [Printer](/handbook/printer)
+* [Printing](/handbook/printer)
 
 {% include section.html %}
 
